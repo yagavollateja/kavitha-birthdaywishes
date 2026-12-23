@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f5">
+  <title>Happy Birthday, Sis! 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floating-hearts" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home">♡ A little surprise</a>
+    <button class="music-toggle" id="musicToggle" aria-label="Toggle music">♫ <span>Music off</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="sparkle s1">✦</div><div class="sparkle s2">✧</div><div class="sparkle s3">✦</div>
+      <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+      <h1>Happy Birthday,<br><span id="sisterNameHero">My Lovely Sister</span><span class="pink">!</span></h1>
+      <p class="hero-copy">To my first best friend, my forever supporter, and the sweetest sister in the world.</p>
+      <a class="primary-btn" href="#letter">Open your surprise <span>♡</span></a>
+      <div class="hero-art" aria-label="Birthday cake illustration">
+        <div class="cake-emoji">🎂</div>
+        <div class="orbit orbit-one">💗</div><div class="orbit orbit-two">🎈</div><div class="orbit orbit-three">✨</div>
+      </div>
+      <p class="scroll-note">SCROLL DOWN FOR YOUR SURPRISE ↓</p>
+    </section>
+
+    <section class="letter-section section" id="letter">
+      <div class="section-tag">A NOTE FROM YOUR BROTHER</div>
+      <h2>A little letter,<br><em>with lots of love.</em></h2>
+      <article class="letter-card">
+        <div class="letter-icon">💌</div>
+        <p>Dear <strong class="sisterName">My Lovely Sister</strong>,</p>
+        <p>Happy Birthday to the person who makes our family brighter just by being herself. Thank you for every laugh, every little fight, every memory, and every moment you've made special.</p>
+        <p>I may not say it every day, but you mean so much to me. I hope this new year brings you endless happiness, good health, success, and everything your heart wishes for.</p>
+        <p>Keep smiling, keep shining, and never stop being the wonderful person you are. No matter how much we grow, you'll always be my favourite sister.</p>
+        <p class="signature">With all my love,<br><span>Your loving brother ❤️</span></p>
+      </article>
+    </section>
+
+    <section class="memories section">
+      <div class="section-tag">OUR LITTLE WORLD</div>
+      <h2>Memories that make<br><em>life sweeter.</em></h2>
+      <p class="section-intro">Add your favourite pictures together here. These little moments deserve to be celebrated.</p>
+      <div class="photo-grid">
+        <label class="photo-slot big">
+          <input type="file" accept="image/*">
+          <img class="default-photo" src="https://res.cloudinary.com/dmn4kh4js/image/upload/v1798048218/IMG20250912224943_q7wrbr.jpg" alt="Pink flowers">
+        </label>
+        <label class="photo-slot">
+          <input type="file" accept="image/*">
+          <img class="default-photo" src="https://res.cloudinary.com/dmn4kh4js/image/upload/v1798048182/IMG20250912223800_ypnuht.jpg" alt="Birthday celebration">
+        </label>
+        <label class="photo-slot">
+          <input type="file" accept="image/*">
+          <img class="default-photo" src="https://res.cloudinary.com/dmn4kh4js/image/upload/v1798048200/IMG20250912224032_bsqx9h.jpg" alt="Friends celebrating together">
+        </label>
+      </div>
+      <p class="tiny-note">Photos are previewed in your browser only; they are not uploaded anywhere.</p>
+    </section>
+
+    <section class="music-section section">
+      <div class="section-tag">A SOUNDTRACK FOR YOU</div>
+      <h2>Press play,<br><em>it's your day!</em></h2>
+      <p class="section-intro">Choose a little original tune for your birthday celebration.</p>
+      <div class="music-card">
+        <div class="record">♫</div>
+        <div class="track-info"><strong id="trackName">Birthday sparkle</strong><span>Original melody • made for this page</span></div>
+        <select id="trackSelect" aria-label="Choose birthday music">
+          <option value="birthday">Birthday sparkle</option>
+          <option value="piano">Gentle piano</option>
+          <option value="celebrate">Party chimes</option>
+        </select>
+        <button class="play-btn" id="playBtn">▶ Play music</button>
+        <p class="music-hint">Music starts only when you press play. Turn it off anytime.</p>
+      </div>
+    </section>
+
+    <section class="cake-section section">
+      <div class="section-tag">MAKE A WISH</div>
+      <h2>One more candle,<br><em>one more beautiful year.</em></h2>
+      <div class="interactive-cake">
+        <div class="flame" id="flame">🔥</div>
+        <div class="candle"></div>
+        <div class="cake-top"></div><div class="cake-body"><span>HAPPY</span><span>BIRTHDAY</span></div>
+        <div class="cake-plate"></div>
+      </div>
+      <button class="primary-btn" id="wishBtn">Blow the candle ✨</button>
+      <p class="wish-message" id="wishMessage">Close your eyes, make a wish, and tap the button. 💗</p>
+    </section>
+
+    <section class="final-section">
+      <div class="final-heart">♡</div>
+      <p class="eyebrow">A FINAL LITTLE REMINDER</p>
+      <h2>You are loved<br>more than words can say.</h2>
+      <p>May your smile stay bright and your dreams come true.</p>
+      <h3>Happy Birthday, <span class="sisterName">My Lovely Sister</span>! 🎀</h3>
+      <p class="footer-love">Made with endless love by your brother.</p>
+    </section>
+  </main>
+  <footer>Made with ♡ just for you</footer>
+  <script src="script.js"></script>
+</body>
+</html>
